@@ -1,0 +1,9 @@
+{
+  "name": "logging_middleware",
+  "version": "1.0.0",
+  "description": "Reusable logging middleware/package for frontend and backend",
+  "main": "index.js",
+  "type": "module",
+  "author": "",
+  "license": "MIT"
+}

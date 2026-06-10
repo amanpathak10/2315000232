@@ -1,0 +1,8 @@
+{
+  "notifications": [
+    { "id": 1, "type": "placement", "title": "Placement Drive", "message": "Company X visiting", "isRead": false, "createdAt": "2026-06-09T12:00:00Z" },
+    { "id": 2, "type": "result", "title": "Exam Results", "message": "Results published", "isRead": false, "createdAt": "2026-06-08T09:00:00Z" },
+    { "id": 3, "type": "event", "title": "Workshop", "message": "React workshop", "isRead": true, "createdAt": "2026-06-01T10:00:00Z" },
+    { "id": 4, "type": "placement", "title": "Placement Update", "message": "Interview schedule", "isRead": false, "createdAt": "2026-06-10T08:00:00Z" }
+  ]
+}
